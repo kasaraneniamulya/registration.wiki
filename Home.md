@@ -7,3 +7,5 @@ step2:
 https://github.com/kasaraneniamulya/registration/blob/master/source/Instructor.html
 When we select submit button with the desired combination(computer science, masters, spring) it would redirect to the page that contain information about the courses that are offered in this semester, prerequisites for each course, credit hours, duration and the corresponding faculty dealing that course.
 ![](https://github.com/kasaraneniamulya/registration/blob/master/documentation/Screenshot%20(2).png)
+step3:
+https://github.com/kasaraneniamulya/registration/blob/master/source/Course1.html
