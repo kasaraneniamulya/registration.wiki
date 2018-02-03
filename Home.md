@@ -1,9 +1,9 @@
 Welcome to the registration wiki!
-
+step1:
 https://github.com/kasaraneniamulya/registration/blob/master/source/registration(2)(1).html
-Created a web page that provides option for choosing different levels of education, semester and career option with drop down lists.
+Created a web page that provides option for choosing career option, different levels of education and semester with drop down lists.
 ![](https://github.com/kasaraneniamulya/registration/blob/master/documentation/Screenshot%20(1).png)
-
+step2:
 https://github.com/kasaraneniamulya/registration/blob/master/source/Instructor.html
-
+When we select submit button with the desired combination it would redirect to the page that contain information about the courses that are offered in this semester, prerequisites for each course, credit hours, duration and the corresponding faculty dealing that course.
 ![](https://github.com/kasaraneniamulya/registration/blob/master/documentation/Screenshot%20(2).png)
