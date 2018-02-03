@@ -9,3 +9,5 @@ When we select submit button with the desired combination(computer science, mast
 ![](https://github.com/kasaraneniamulya/registration/blob/master/documentation/Screenshot%20(2).png)
 step3:
 https://github.com/kasaraneniamulya/registration/blob/master/source/Course1.html
+If we select any of the course description hyperlink or textbook image it will provide details of available seats and a page for registration.
+![](https://github.com/kasaraneniamulya/registration/blob/master/documentation/Screenshot%20(3).png)
