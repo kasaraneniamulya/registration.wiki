@@ -16,3 +16,4 @@ When a person get registered by clicking register button automatically the avail
 ![](https://github.com/kasaraneniamulya/registration/blob/master/documentation/Screenshot%20(7).png):
 /////////////////////////////////////////////////////////////////////////////////////////////////////
 The above steps are same even for other streams.
+https://github.com/kasaraneniamulya/registration/blob/master/source/professor.html
